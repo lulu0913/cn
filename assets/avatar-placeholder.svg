@@ -1,0 +1,9 @@
+<svg width="480" height="560" viewBox="0 0 480 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="480" height="560" rx="36" fill="#EEF3FF"/>
+  <rect x="36" y="36" width="408" height="488" rx="28" fill="#FFFFFF"/>
+  <circle cx="240" cy="188" r="82" fill="#DCE6FF"/>
+  <path d="M126 404C126 336.517 180.517 282 248 282H232C299.483 282 354 336.517 354 404V426H126V404Z" fill="#DCE6FF"/>
+  <circle cx="240" cy="188" r="48" fill="#6E8CFF"/>
+  <path d="M168 404C168 358.742 204.742 322 250 322H230C275.258 322 312 358.742 312 404V426H168V404Z" fill="#6E8CFF"/>
+  <text x="240" y="492" text-anchor="middle" fill="#315EFB" font-size="28" font-family="Arial, sans-serif" font-weight="700">Replace with your photo</text>
+</svg>
